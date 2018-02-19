@@ -4,4 +4,12 @@ You must use a username that has access rights to API on your server.
 
 So, on your Centreon server, go to "_Configuration_ >> _Users_" and add the right "_REACH API_" to the user you are going to use.
 
+
 ![reach_api](https://github.com/nutzmdm/superVize/raw/master/images/Screenshots/wiki_config_user_on_server1.png)
+
+Next, in the app, on the login page:
+  * Enter the server address, it should look like _http://www.mycompany.com/api_
+  * Enter the username for which you gave the right "reach api"
+  * Enter this user password
+
+You can uncheck "Save credentials" if you want to disable automatic log in.
