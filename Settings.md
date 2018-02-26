@@ -1,6 +1,4 @@
-# Settings
-
-* Page 1 :
+# Page 1
 
  <p align="center">
   <img src="https://github.com/nutzmdm/superVize/raw/master/images/Wiki/wiki_settings_page1.png" alt="Settings page 1"/>
@@ -11,7 +9,7 @@
  * Add server. 
     Click on [ADD SERVER] button to display a popup in which you can add a new server credentials.
 <p align="center">
-  <img src="https://github.com/nutzmdm/superVize/raw/master/images/Wiki/wiki_add_server.png" alt="Add server"/>
+  <img src="https://github.com/nutzmdm/superVize/raw/master/images/Wiki/wiki_settings_popup_add_server.png" alt="Add server"/>
 </p>
 
 * You may have chosen not to save credentials on login page. In this case, [DELETE SERVER] button is disabled and a different popup is shown.
