@@ -15,4 +15,8 @@ Next, in the app, on the login page:
 
 You can uncheck "Save credentials" if you want to disable automatic log in. In that case, credentials stay valids as long as you don't click "Exit" in application menu. Moreover, you can't register new servers from settings page.
 
+<p align="center">
+  <img src="https://github.com/nutzmdm/superVize/raw/master/images/Wiki/wiki_login_page.png" alt="Login page"/>
+</p>
+
 ![login page](https://github.com/nutzmdm/superVize/raw/master/images/Wiki/wiki_login_page.png)
