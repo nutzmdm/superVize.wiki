@@ -1,3 +1,3 @@
-Welcome to the superVize wiki !
+Welcome to the superVize's application wiki !
 
 
