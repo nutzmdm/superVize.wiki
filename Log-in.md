@@ -18,5 +18,3 @@ You can uncheck "Save credentials" if you want to disable automatic log in. In t
 <p align="center">
   <img src="https://github.com/nutzmdm/superVize/raw/master/images/Wiki/wiki_login_page.png" alt="Login page"/>
 </p>
-
-![login page](https://github.com/nutzmdm/superVize/raw/master/images/Wiki/wiki_login_page.png)
