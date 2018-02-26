@@ -2,6 +2,7 @@
 
 Bugfixes :
  * fixed a bug that prevented login snackbars from appearing (they show connection errors)
+ * Fixed a bug that requests loop while application goes to background 
 
 Improvments:
  * Add multi Centreon servers support (see login wiki page for more infos)
