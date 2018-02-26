@@ -5,7 +5,7 @@ You must use a username that has access rights to API on your server.
 So, on your Centreon server, go to "_Configuration_ >> _Users_" and add the right "_REACH API_" to the user you are going to use.
 
 
-![reach_api](https://github.com/nutzmdm/superVize/raw/master/images/Screenshots/wiki_config_user_on_server1.png)
+![reach_api](https://github.com/nutzmdm/superVize/raw/master/images/Wiki/wiki_config_user_on_server1.png)
 
 Next, in the app, on the login page:
   * Enter an alias for your server. it is he who will appear in the list of servers in the application menu. This name is completely free.
