@@ -5,7 +5,7 @@
 </p>
 
  * Delete registered servers.
-    Select a server in list then click on [DELETE THIS SERVER]
+    Select a server in list then click on [DELETE THIS SERVER] button
  * Add server. 
     Click on [ADD SERVER] button to display a popup in which you can add a new server credentials.
 <p align="center">
