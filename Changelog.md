@@ -1,8 +1,7 @@
 1.0.1 
-- Bugfixes :
+Bugfixes :
 * fixed a bug that prevented login snackbars from appearing (they show connection errors)
-
--Improvments:
+Improvments:
 * Add multi Centreon servers support (see login wiki page for more infos)
 * Add tooltips on login page
 * Minor UI improvments
