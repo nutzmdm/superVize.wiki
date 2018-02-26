@@ -8,6 +8,7 @@ So, on your Centreon server, go to "_Configuration_ >> _Users_" and add the righ
 ![reach_api](https://github.com/nutzmdm/superVize/raw/master/images/Screenshots/wiki_config_user_on_server1.png)
 
 Next, in the app, on the login page:
+  * Enter an alias for your server. it is he who will appear in the list of servers in the application menu. This name is completely free
   * Enter the server address, it should look like _http://www.mycompany.com/api_
   * Enter the username for which you gave the right "reach api"
   * Enter this user password
