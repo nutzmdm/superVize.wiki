@@ -1,0 +1,5 @@
+The menu allows you to navigate between the different pages of the application. It also allows you to change server.
+
+<p align="center">
+  <img src="https://github.com/nutzmdm/superVize/raw/master/images/Wiki/wiki_menu_serverlist_clicked.png" alt="Menu servers clicked"/>
+</p>
