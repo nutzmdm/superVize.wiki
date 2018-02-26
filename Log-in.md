@@ -13,4 +13,4 @@ Next, in the app, on the login page:
   * Enter the username for which you gave the right "reach api"
   * Enter this user password
 
-You can uncheck "Save credentials" if you want to disable automatic log in.
+You can uncheck "Save credentials" if you want to disable automatic log in. In that case, credentials stay valids as long as you don't click "Exit" in application menu. Moreover, you can't register new servers from settings page.
