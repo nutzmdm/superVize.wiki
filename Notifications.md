@@ -1,7 +1,7 @@
-#Hosts
+# Hosts
  
- *Only for 'UNHANDLED' hosts
+ * Only for 'UNHANDLED' hosts
 
-#Services
+# Services
 
-**Only for 'UNHANDLED' services
+ * Only for 'UNHANDLED' services
