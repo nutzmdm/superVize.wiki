@@ -6,11 +6,15 @@ Bugfixes :
  * Fixed a bug on dashboard auto update
  * Fixed a bug in background update which meant that when the application was in the background, authentication might not 
    be possible
+ * The operation when [Save credentials] was not checked was not the one expected
 
 Improvments:
  * Add multi Centreon servers support (see login wiki page for more infos)
  * Add tooltips on login page
  * Minor UI improvments
+ * Detect if network connection is available when app is on login page
+ * Notifications improvments : App internal sound + vibrate (possibility to desactivate them in settings), they are now 
+   grouped (groups [services] and [hosts]
 
 ***
 
