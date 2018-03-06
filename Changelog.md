@@ -15,6 +15,7 @@ Improvments:
  * Detect if network connection is available when app is on login page
  * Notifications improvments : App internal sound + vibrate (possibility to desactivate them in settings), they are now 
    grouped (groups "services" and "hosts")
+ *Add 'about' page in settings
 
 ***
 
