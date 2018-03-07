@@ -16,6 +16,7 @@ Improvments:
  * Notifications improvments : App internal sound + vibrate (possibility to desactivate them in settings), they are now 
    grouped (groups "services" and "hosts")
  * Add 'about' page in settings
+ * Add swipe from the left edge of the screen to show menu
 
 ***
 
