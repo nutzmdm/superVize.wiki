@@ -1,4 +1,4 @@
-# 1.1.0 :
+# 1.1.0 : (not yet published)
 
 Bugfixes :
  * fixed a bug that prevented login snackbars from appearing (they show connection errors)
