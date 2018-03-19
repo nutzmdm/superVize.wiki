@@ -17,9 +17,10 @@ Improvments:
    grouped (groups "services" and "hosts")
  * Add 'about' page in settings
  * Add swipe from the left edge of the screen to show menu
+ * Disable optimisations that prevented app to enter in Android DOZE mode. Consequences : background notifications will 
+   work randomly. Local notifications will now be received when the app is in the foreground
 
 ***
-
 
 # 1.0.0 :
 
